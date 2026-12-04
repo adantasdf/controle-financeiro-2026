@@ -11,3 +11,17 @@ __pycache__/
 # Arquivos de sistema e editor
 .DS_Store
 .vscode/
+
+# Cópias locais e arquivos de recuperação
+*.bak
+*.bak.*
+*.bak_*
+*.com-erro.*
+*.db.bak*
+app_backup*.py
+app_bkp*.py
+
+# Segredos locais do Streamlit
+.streamlit/secrets.toml
+.streamlit/credentials.toml
+.streamlit/
